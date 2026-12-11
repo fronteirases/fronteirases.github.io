@@ -13,3 +13,38 @@
 
 Site: <https://adolfoneto.elixiremfoco.com>
 
+
+## Laudelino Cordeiro Bastos
+
+[Lattes](http://lattes.cnpq.br/1231141260610815)
+
+[Google Acadêmico](https://scholar.google.com/citations?user=dRYKvpsAAAAJ)
+
+## Maria Cláudia Emer
+
+[Lattes](http://lattes.cnpq.br/8275326076771841)
+
+
+[Google Acadêmico](https://scholar.google.com/citations?user=4i7kDeMAAAAJ)
+
+## Michel Albonico
+
+[Lattes](http://lattes.cnpq.br/2972309763879154)
+
+[Página pessoal](https://michel.iotrixx.com.br/)
+
+[Google Acadêmico](https://scholar.google.com.br/citations?user=pazJN8cAAAAJ&hl=en)
+
+
+## Pedro Henrique Kuroishi
+
+[Google Acadêmico](https://scholar.google.com/citations?user=9K1APegAAAAJ&hl=en)
+
+## Roberto Santos
+
+[Google Acadẽmico](https://scholar.google.com/citations?hl=en&user=Z8ZgbKAAAAAJ)
+
+
+# Página de Docentes do PPGCA
+
+<https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgca-ct/docentes>
