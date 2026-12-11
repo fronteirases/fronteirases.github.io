@@ -10,8 +10,11 @@
 <img src="https://adolfoneto.elixiremfoco.com/images/AdolfoNeto_240x240.jpg" alt="rosto de Adolfo Neto" width="240">
 
 
+[Lattes](http://lattes.cnpq.br/0071119715272492)
 
-Site: <https://adolfoneto.elixiremfoco.com>
+[Página pessoal](https://adolfoneto.elixiremfoco.com)
+
+[Google Acadêmico](https://scholar.google.com.br/citations?user=R7hC3-wAAAAJ)
 
 
 ## Laudelino Cordeiro Bastos
