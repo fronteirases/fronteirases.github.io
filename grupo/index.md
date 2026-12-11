@@ -35,7 +35,7 @@ Estes são os professores e professoras que atuam em pesquisa em Engenharia de S
 
 [Lattes](http://lattes.cnpq.br/2972309763879154)
 
-[Página pessoal](https://michel.iotrixx.com.br/)
+[Página pessoal](https://michelalbonico.gitgub.io)
 
 [Google Acadêmico](https://scholar.google.com.br/citations?user=pazJN8cAAAAJ&hl=en)
 
