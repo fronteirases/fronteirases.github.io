@@ -1,6 +1,6 @@
 # Grupo de Pesquisa em Engenharia de Software da UTFPR Curitiba
 
-Estes são os professores e professoras que atuam em pesquisa em Engenharia de Software na UTFPR Curitiba. Mais informações na [Página de docentes do PPGCA](https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgca-ct/docentes).
+Estes são alguns do professores e professoras que atuam em pesquisa em Engenharia de Software na UTFPR Curitiba (professores da UTFPR Curitiba ou que orientam estudantes da UTFPR Curitiba). Mais informações na [Página de docentes do PPGCA](https://www.utfpr.edu.br/cursos/coordenacoes/stricto-sensu/ppgca-ct/docentes).
 
 # Professores-pesquisadores
 
