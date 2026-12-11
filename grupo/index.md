@@ -46,7 +46,7 @@ Estes são os professores e professoras que atuam em pesquisa em Engenharia de S
 
 ## Roberto Santos
 
-[Google Acadẽmico](https://scholar.google.com/citations?hl=en&user=Z8ZgbKAAAAAJ)
+[Google Acadẽmico](https://scholar.google.com/citations?user=OiisfSgAAAAJ&hl=en)
 
 
 
