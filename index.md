@@ -68,6 +68,7 @@ CANSEI DE ATUALIZAR
 
 [Página com episódios](episodios/)
 
+- [4: A Próxima Fronteira da Engenharia de Software (2026 - Parte 1): IA, Humanização e o Futuro do Ensino](../episodios/paginas/74)
 - [73: Podcasting as a Research Method, Dr. Simone Eringfeld](../episodios/paginas/73)
 - [72: Programa Unico Academia: uma Visão Geral, José Carlos Maldonado e Roger Granada](../episodios/paginas/72)
 - [71: Uma estrutura de descoberta para projetos de inovação em IA, Mariana Crisostomo Martins](../episodios/paginas/71)
